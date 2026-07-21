@@ -54,6 +54,4 @@ patient = {
 
 Le résultat affiche la prédiction (malade ou sain), la probabilité, et le niveau de risque.
 
-## Remarque
 
-⚠️ Le script contient une petite erreur à corriger avant utilisation : à la ligne `if prediction -- 1:`, il faut écrire `if prediction == 1:` (l'opérateur de comparaison est mal écrit).

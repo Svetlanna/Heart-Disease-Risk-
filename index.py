@@ -471,7 +471,7 @@ def afficher_prediction(patient_data):
     print("\n---------- resultat ----------")
 
 
-    if prediction -- 1:
+    if prediction == 1:
 
         print(
             "prediction : Maladie cardiaque"
